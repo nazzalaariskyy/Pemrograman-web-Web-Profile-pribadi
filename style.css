@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #0f0f0f, #210041);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#container {
+  text-align: center;
+  width: 80%;
+  max-width: 900px;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  background: linear-gradient(to right, #C77DFF, #C8B6FF, #FFCAD4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.profile {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.profile::before {
+  content: "";
+  position: absolute;
+  width: 220px;         
+  height: 220px;
+  top: -18px;  
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 0 30px rgba(183, 110, 255, 0.4);
+  z-index: 0;
+}
+
+.profile-img {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+#content {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.biodata, #kontak {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 15px;
+  width: 45%;
+  min-width: 300px;
+  text-align: left;
+}
+
+.subtitle {
+  display: inline-block;
+  background: #444;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+p {
+  margin: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 6px;
+}
+
+p i {
+  margin-right: 8px;
+  color: #ff9ccf;
+}
+
+.teksKontak {
+    text-decoration: none;
+    color: #fff;
+}
